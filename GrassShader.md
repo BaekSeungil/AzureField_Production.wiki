@@ -1,6 +1,12 @@
+
+#프리뷰
+![image](https://github.com/MrBadToast/AzureField_Production/assets/19338839/7135f2a3-fcdf-44fd-aa7c-bf60ca28348c)
+
+
+예제 파일은 여기에 존재합니다.
+
 ![image](https://github.com/MrBadToast/AzureField_Production/assets/19338839/44b27754-70f3-4f57-913e-a0c6133c8676)
 
-기본적으로 파일은 여기에 존재합니다.
 # 파라메터 설명
 
 ![image](https://github.com/ashuatz/CK_GGE_Final/assets/19338839/51052e6e-f6a9-4114-827f-255c49ad3b51)
